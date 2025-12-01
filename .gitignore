@@ -1,0 +1,5 @@
+src/tf18_env/
+data/
+.vscode/
+__pycache__/
+*.pyc
